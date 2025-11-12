@@ -1,0 +1,23 @@
+{
+  "name": "pw-ai-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "report": "allure generate allure-results --clean -o allure-report && allure open allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@global-cache/playwright": "^0.3.2",
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0",
+    "allure-commandline": "^2.34.1",
+    "allure-playwright": "^3.4.2",
+    "rimraf": "^6.1.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}

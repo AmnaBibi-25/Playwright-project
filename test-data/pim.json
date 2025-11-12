@@ -1,0 +1,17 @@
+{
+    "addEmployee": {
+        "firstName": "Layla",
+        "middleName":"",
+        "lastName": "Khan",
+        "employeeId": "2275"
+    },
+    "editEmployee": {
+        "firstName": "Layla",
+        "middleName": "Asfar",
+        "lastName": "Khan",
+        "nationality": "Pakistani",
+        "maritalStatus": "Single",
+        "gender": "Female"
+    }
+    
+}

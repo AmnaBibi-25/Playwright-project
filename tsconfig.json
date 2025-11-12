@@ -1,0 +1,22 @@
+// tsconfig.json
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "lib": ["es2020"],
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "outDir": "dist"
+  },
+  "include": [
+    "tests/**/*.ts",
+    "auth/**/*.ts",
+    "actions/**/*.ts",
+    "pages/**/*.ts",
+    "test-data/**/*.json",
+    "types/**/*.d.ts"
+, "global-setup.ts"  ]
+}

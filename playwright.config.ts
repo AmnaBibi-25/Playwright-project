@@ -30,7 +30,7 @@ export const envConfig = {
 }
 
 export default defineConfig({
-  globalSetup: './helpers/auth.global.ts',
+  globalSetup: 'global.setup.ts',
   testDir: './tests',
   /* Run tests in files in parallel */
   fullyParallel: true,
@@ -53,7 +53,7 @@ export default defineConfig({
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on',
     screenshot: 'on',
-    storageState: 'auth.json',
+    storageState: undefined,
     baseURL: 'https://opensource-demo.orangehrmlive.com/web/',
     headless: true
   },

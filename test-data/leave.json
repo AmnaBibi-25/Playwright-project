@@ -1,0 +1,16 @@
+{
+    "employee": {
+        "username": "employee1",
+        "password": "password123"
+    },
+    "manager": {
+        "username": "manager1",
+        "password": "password123"
+    },
+    "leave": {
+        "type": "Annual Leave",
+        "startDate": "2025-11-20",
+        "endDate": "2025-11-25",
+        "comment": "Family vacation"
+    }
+}

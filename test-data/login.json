@@ -1,4 +1,11 @@
 {
+    "manager": {
     "username": "Admin",
-    "password": "admin123"  
+    "password": "admin123" 
+    },
+    "employee": {
+        "username": "employee1",
+        "password": "password123"
+    }
+ 
 }
